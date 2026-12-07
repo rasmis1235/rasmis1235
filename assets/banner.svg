@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#151a35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.85" cy="0.3" r="0.45">
+      <stop offset="0" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .name { font: 700 56px 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .role { font: 500 22px 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .mono { font: 500 16px 'Cascadia Code', 'Fira Code', Consolas, monospace; fill: #94a3b8; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .float { animation: float 6s ease-in-out infinite; }
+      @keyframes float { 50% { transform: translateY(-8px); } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+  <rect x="0" y="294" width="1200" height="6" fill="url(#accent)"/>
+
+  <text x="64" y="92" class="mono">~/rasmis1235 $ whoami<tspan class="cursor" fill="#22d3ee"> ▍</tspan></text>
+  <text x="64" y="160" class="name">Rasmi Ranjan Sahoo</text>
+  <rect x="64" y="178" width="120" height="4" rx="2" fill="url(#accent)"/>
+  <text x="64" y="222" class="role">Builder of games, tools &amp; tiny servers that just work</text>
+  <text x="64" y="256" class="mono">python · typescript · c++ · game dev · automation</text>
+
+  <!-- isometric cube motif -->
+  <g transform="translate(930 70)"><g class="float">
+    <polygon points="90,0 170,45 90,90 10,45" fill="#22d3ee" fill-opacity="0.85"/>
+    <polygon points="10,45 90,90 90,180 10,135" fill="#818cf8" fill-opacity="0.85"/>
+    <polygon points="170,45 90,90 90,180 170,135" fill="#f472b6" fill-opacity="0.75"/>
+    <polygon points="90,0 170,45 90,90 10,45" fill="none" stroke="#ffffff" stroke-opacity="0.4"/>
+    <text x="90" y="56" text-anchor="middle" class="mono" fill="#0b1020" style="font-weight:700">&lt;/&gt;</text>
+  </g></g>
+</svg>
