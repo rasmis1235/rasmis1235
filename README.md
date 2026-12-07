@@ -80,10 +80,6 @@ I like building things people can actually **use** — from a one-file movie ser
 ### 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rasmis1235&bg_color=0b1020&color=cbd5e1&line=818cf8&point=22d3ee&area=true&area_color=818cf8&hide_border=true&radius=12" alt="Contribution graph" width="100%">
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=rasmis1235&background=0b1020&border=0b1020&ring=818cf8&fire=f472b6&currStreakNum=f8fafc&sideNums=f8fafc&currStreakLabel=22d3ee&sideLabels=cbd5e1&dates=94a3b8" alt="GitHub streak" height="170">
 </p>
 
