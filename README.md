@@ -11,11 +11,11 @@
 
 ### 👋 Hey, I'm Rasmi
 
-I like building things people can actually **use** — from a one-file movie server for your phone to browser tools for game artists.
+I like building things people can actually **use** — from Unreal Engine 5 plugins and zero-dependency developer CLIs to one-file local servers and Windows tools.
 
-- 🎮 Into **game dev** — 3D assets, engines, multiplayer servers
-- 🛠️ Making **zero-install tools** that run anywhere
-- 📈 Tinkering with **trading systems** and automation
+- 🎮 Into **game dev** — Unreal Engine 5 C++ plugins, 3D asset pipelines, multiplayer servers
+- 🛠️ Making **zero-dependency tools** published on npm, PyPI, and GitHub Releases
+- 📈 Tinkering with **automation** and AI coding workflows (MCP)
 - 🎬 Running a YouTube pipeline — **Who Knew Lab**
 - 🌱 Always learning: C++, Rust, real-time systems
 
@@ -24,6 +24,23 @@ I like building things people can actually **use** — from a one-file movie ser
 ### 🚀 Featured projects
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧠 <a href="https://github.com/rasmis1235/SynapseBridge">SynapseBridge</a></h4>
+      Fab-ready Unreal Engine 5.7/5.8 C++ Editor plugin + auto-reconnecting MCP server (`synapse-ue-mcp`) for Antigravity, Claude, ChatGPT & Cursor. Deep Blueprint/collapsed-graph R/W, AnimGraph & Motion Matching, Map/Mesh tools, and shared agent memory.
+      <br><br>
+      <img src="https://img.shields.io/badge/UE5-5.7%20%7C%205.8-0E1128?style=flat-square&logo=unrealengine" alt="UE5">
+      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+      <img src="https://img.shields.io/badge/MCP-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="MCP">
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔒 <a href="https://github.com/rasmis1235/LagLock">LagLock</a></h4>
+      Free NetLimiter alternative for Windows 10/11 gamers: block any app's internet, throttle per-app download/upload speed, and toggle one-click gaming modes.
+      <br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Windows-WinDivert-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows">
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🎞️ <a href="https://github.com/rasmis1235/hotspot-movie-server">hotspot-movie-server</a></h4>
@@ -55,17 +72,22 @@ I like building things people can actually **use** — from a one-file movie ser
       <img src="https://img.shields.io/badge/YouTube_API-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube API">
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>⛏️ <a href="https://github.com/rasmis1235/PixelBros">PixelBros</a></h4>
-      Minecraft server setup and scripts.
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌐 <a href="https://github.com/rasmis1235/rasmis1235.me">rasmis1235.me</a></h4>
-      My personal website.
-    </td>
-  </tr>
 </table>
+
+---
+
+### 📦 Published Packages & Developer CLIs
+
+| Package / Tool | Registry / Release | Purpose |
+| :--- | :--- | :--- |
+| [**cross-os-lint**](https://github.com/rasmis1235/cross-os-lint) | [npm](https://www.npmjs.com/package/cross-os-lint) · [GitHub](https://github.com/rasmis1235/cross-os-lint/releases) | Catch Windows/macOS/Linux filename, case-collision, reserved-name & `MAX_PATH` bugs in CI |
+| [**gltf-budget**](https://github.com/rasmis1235/gltf-budget) | [npm](https://www.npmjs.com/package/gltf-budget) · [Action](https://github.com/rasmis1235/gltf-budget-action) · [Vite](https://www.npmjs.com/package/vite-plugin-gltf-budget) | Check `.glb`/`.gltf` 3D assets against triangle, draw-call & texture budgets in CI & Vite |
+| [**winget-sync**](https://github.com/rasmis1235/winget-sync) | [PyPI](https://pypi.org/project/winget-sync/) · [GitHub](https://github.com/rasmis1235/winget-sync/releases) | Clean, diff, and sync Windows WinGet app profiles without OS/driver/VC++ bloat |
+| [**env-drift-lint**](https://github.com/rasmis1235/env-drift-lint) | [PyPI](https://pypi.org/project/env-drift-lint/) · [GitHub](https://github.com/rasmis1235/env-drift-lint/releases) | Static AST/JS/TS/Docker/Actions scanner detecting `.env.example` drift without reading secrets |
+| [**uv-doctor**](https://github.com/rasmis1235/uv-doctor) | [PyPI](https://pypi.org/project/uv-doctor/) · [GitHub](https://github.com/rasmis1235/uv-doctor/releases) | Diagnose `uv` workspaces for version drift, lockfile freshness & Windows longpath hazards |
+| [**pep594-check**](https://github.com/rasmis1235/pep594-check) | [PyPI](https://pypi.org/project/pep594-check/) · [GitHub](https://github.com/rasmis1235/pep594-check/releases) | Scan Python codebases & deps for PEP 594 removed stdlib modules (Python 3.12–3.14) |
+| [**cross-os-lint-py**](https://github.com/rasmis1235/cross-os-lint-py) · [**gltf-budget-py**](https://github.com/rasmis1235/gltf-budget-py) | [GitHub Releases](https://github.com/rasmis1235/cross-os-lint-py/releases) | Pure-Python ports & pre-commit hooks for cross-OS linting and glTF 2.0/GLB asset budgets |
+| [**ctx-curator**](https://github.com/rasmis1235/ctx-curator) · [**pr-lens**](https://github.com/rasmis1235/pr-lens) | [GitHub Releases](https://github.com/rasmis1235/ctx-curator/releases) | AST import-graph context bundler (with secret redaction) & zero-LLM git PR diff checklist |
 
 ---
 
